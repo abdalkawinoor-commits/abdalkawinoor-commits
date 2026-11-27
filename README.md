@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Noor Abdalkawi
 
-<!--
-**abdalkawinoor-commits/abdalkawinoor-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Table of Contents
+- [About Me](#about-me)
+- [Technical Skills](#technical-skills)
+- [Featured Projects](#featured-projects)
+- [Contact](#contact)
 
-Here are some ideas to get you started:
+## About Me
+- Computer Science student at the University of Illinois Chicago (May 2028)
+- Seeking Software Engineering internships to build applications with people in mind
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- **Languages:** C, C++, Python, Java, HTML/CSS
+- **Focus Areas:** Data Structures, Algorithms, Object-Oriented Programming
+
+## Featured Projects
+- **C++ Substitution Cipher** — Encrypts, decrypts, and cracks substitution ciphers using dictionary matching and quadgram frequency analysis.
+
+## Contact
+- **Email:** abdalkawinoor@gmail.com
+- **LinkedIn:** [linkedin.com/in/noorabdalkawi](https://www.linkedin.com/in/noorabdalkawi)

@@ -43,6 +43,7 @@
 
 ## Table of Contents — Projects
 
+- [Hero vs. Baddies](https://github.com/abdalkawinoor-commits/hero-vs-baddies) — C++ terminal grid escape game using object-oriented programming, polymorphism, and a custom 2D grid.
 - [C++ Substitution Cipher](https://github.com/abdalkawinoor-commits/Substitution-cipher) — Encrypts, decrypts, and cracks substitution ciphers using dictionary matching and quadgram frequency analysis.
 
 <p align="center">
